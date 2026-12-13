@@ -1,0 +1,65 @@
+$ npm run test:coverage -- --verbose
+PASS tests/plan.test.jsx (12.281 s)
+  √ agrega una rutina al plan, la completa y conserva el avance al volver a abrirlo (980 ms)
+  √ agrega el plan de resistencia respetando los días y las marcas que ya existen (150 ms)
+  √ asigna los días del plan si las tres rutinas se agregaron por separado (101 ms)
+  √ suma solo las rutinas completas de la semana visible y descuenta las que se quitan (344 ms)
+  √ organiza tres días y mantiene el avance independiente cada semana (804 ms)
+
+PASS tests/detalle.test.jsx (8.526 s)
+  √ muestra en orden las series, repeticiones y descansos de resistencia (1159 ms)
+  √ guarda el avance por ejercicio en Circuito de cuerpo completo (638 ms)
+  √ guarda el avance por ejercicio en Cardio por intervalos (398 ms)
+  √ guarda el avance por ejercicio en Movilidad de cuerpo completo (402 ms)
+  √ guarda el avance por ejercicio en Resistencia 1 · Empuje (442 ms)
+  √ guarda el avance por ejercicio en Resistencia 2 · Tirón (456 ms)
+  √ guarda el avance por ejercicio en Resistencia 3 · Piernas y abdomen (475 ms)
+  √ guarda el avance por ejercicio en Brazos y hombros (472 ms)
+  √ guarda el avance por ejercicio en Empuje · Pecho y tríceps (455 ms)
+  √ guarda el avance por ejercicio en Tirón · Espalda y bíceps (525 ms)
+  √ guarda el avance por ejercicio en Piernas y abdomen (507 ms)
+  √ informa si el identificador del detalle no existe (52 ms)
+  √ permite recuperar el detalle después de un error en GraphQL (86 ms)
+  √ permite volver a intentar si GraphQL falla dos veces seguidas (194 ms)
+
+PASS tests/persistencia.test.jsx
+  √ conserva los planes anteriores y separa los ejercicios de cada rutina (433 ms)
+  √ conserva los días de Fuerza A y B al pasar a resistencia (72 ms)
+  √ mueve las marcas de resistencia con sus ejercicios sin mezclarlas entre semanas (181 ms)
+  √ muestra el plan vacío si el navegador contiene datos que no se pueden leer (26 ms)
+  √ conserva las otras rutinas si una tiene marcas inválidas (49 ms)
+
+PASS tests/catalogo.test.jsx
+  √ carga el catálogo por REST y consulta el detalle al seleccionar un elemento (562 ms)
+  √ filtra las tarjetas por categoría y conserva el filtro al volver del detalle (351 ms)
+  √ muestra el catálogo vacío cuando la lista no trae elementos (35 ms)
+  √ permite reintentar cuando REST responde con un error (166 ms)
+  √ ofrece volver al inicio si la ruta no existe (50 ms)
+
+PASS tests/inicio.test.jsx
+  √ espera a que MSW esté listo antes de montar la aplicación (853 ms)
+  √ avisa al usuario si el navegador no puede iniciar MSW (402 ms)
+
+PASS tests/semana.test.jsx
+  √ el lunes inicia otra semana incluso al cambiar de año (2 ms)
+
+--------------|---------|----------|---------|---------|-------------------
+File          | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s
+--------------|---------|----------|---------|---------|-------------------
+All files     |     100 |    97.72 |     100 |     100 |
+ src          |     100 |    97.69 |     100 |     100 |
+  App.jsx     |     100 |    97.91 |     100 |     100 | 50-51
+  domain.js   |     100 |    96.77 |     100 |     100 | 212
+  main.jsx    |     100 |      100 |     100 |     100 |
+  services.js |     100 |      100 |     100 |     100 |
+  week.js     |     100 |      100 |     100 |     100 |
+ src/mocks    |     100 |      100 |     100 |     100 |
+  browser.js  |     100 |      100 |     100 |     100 |
+  handlers.js |     100 |      100 |     100 |     100 |
+--------------|---------|----------|---------|---------|-------------------
+Test Suites: 6 passed, 6 total
+Tests:       32 passed, 32 total
+Snapshots:   0 total
+Time:        37.569 s
+Ran all test suites.
+Código de salida 0

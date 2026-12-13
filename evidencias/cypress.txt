@@ -1,0 +1,59 @@
+$ npm run test:e2e
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        14.5.4                                                                         │
+  │ Browser:        Electron 130 (headless)                                                        │
+  │ Node Version:   v24.16.0                                                                       │
+  │ Specs:          1 found (entrenamientos.cy.js)                                                 │
+  │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  entrenamientos.cy.js                                                            (1 of 1)
+
+
+  Seguimiento de entrenamientos
+    √ filtra por categoría y vuelve a todas las rutinas (5259ms)
+    √ guarda el día y separa el avance de dos semanas (1149ms)
+    √ permite elegir tres días de resistencia desde el celular (1193ms)
+    √ carga el catálogo con tipo y duración (287ms)
+    √ abre un detalle con repeticiones y calorías (366ms)
+    √ guarda los ejercicios marcados y completa la rutina en el celular (1651ms)
+    √ agrega un entrenamiento al plan, lo completa y conserva el avance (1077ms)
+    √ vuelve al listado desde un detalle y puede seleccionar otra rutina (432ms)
+
+
+  8 passing (12s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        8                                                                                │
+  │ Passing:      8                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     11 seconds                                                                       │
+  │ Spec Ran:     entrenamientos.cy.js                                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ √  entrenamientos.cy.js                     00:11        8        8        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    √  All specs passed!                        00:11        8        8        -        -        -
